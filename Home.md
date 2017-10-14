@@ -5,7 +5,7 @@ Welcome to the JDOLLAR2.0Part3 wiki!
 ==================
 
 
-JDOLLAR2.0-V.1-PART3 is   invented  in JDOLLAR(JWEB) by  wilmix  jemin  j in  year  2017  focused  only  for  webapplication.
+JDOLLAR2.0-V.1-PART3 is   invented  in JDOLLAR(JWEB) by  wilmix  jemin  j in  year  2017  focused  only  for  webapplication.  
 
 and   so  JDOLLAR2.0-V.1-PART3   is  ranked  as  RANK Z'  P.L
 
@@ -71,3 +71,12 @@ m)  JDOLLAR2.0--WEBC  =>  USed  with  WEBC  -Simulation, hospital  mgt. with wno
 
 n) JDOLLAR2.0--JSHELL =>  used   with  projects  like  Govt with  wdbajdollar  db
 
+
+
+JSHEILD   
+=========
+
+
+JSHEILD  is    a  new  framework invented in J$ focused  for  ENCODING  AND  DECODING with Encryption Technology  is  focused.
+
+ 
